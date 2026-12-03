@@ -749,7 +749,7 @@ and if ever you have those days na everything feels overwhelming, i hope you rem
 
 i don't know what the future holds, and honestly, i'm not trying to figure everything out right now. i'm just happy that i got to know you, and i'm grateful that somehow, our paths crossed.
 
-so ayun lang muna. hahahahaha. ang haba na pala nito, parang essay na ata instead of a secret message. 😭
+so ayun lang muna. hahahahaha. ang haba na pala nito, parang essay na ata instead of a secret message. 
 
 anyway, please take care of yourself always, anneee! keep being you, and don't forget to smile. i wish you nothing but the best, always.
 
